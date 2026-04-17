@@ -14,4 +14,4 @@ Also developing [CrewBox](https://crewbox.io) — containerized AI employees wit
 **Deep in:** C++, computer graphics, distributed systems, real-time pipelines.
 
 **Open to senior contract engineering work** — AI infrastructure, systems, backend, macOS.
-Reach me: jorge.amengol@gmail.com · [LinkedIn](https://linkedin.com/in/amengol)
+Reach me: [LinkedIn](https://linkedin.com/in/amengol)
