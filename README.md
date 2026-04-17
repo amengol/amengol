@@ -1,16 +1,17 @@
-## Hi there 👋
+### Jorge Amengol
+Principal Engineer · Technical Founder · Richmond, BC
 
-<!--
-**amengol/amengol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building [BlueDrip](https://bluedrip.io) — a local-first, AI-powered iMessage drip engine for macOS.
+Also developing [CrewBox](https://crewbox.io) — containerized AI employees with persistent memory and tool use.
 
-Here are some ideas to get you started:
+**Background:** 15 years in production systems.
+- Ex-Unity (distributed render pipelines on GKE, Apple Vision Pro)
+- Ex-SkyBox Labs (Minecraft, shipped to 170M+ MAU)
+- Ex-MDA Space (aviation software for U.S. Air Force, NGA, RCAF)
+- Ex-Orbx Simulation Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Current stack:** Python, FastAPI, TypeScript, React, Supabase, Docker, LLMs, MCP.
+**Deep in:** C++, computer graphics, distributed systems, real-time pipelines.
+
+**Open to senior contract engineering work** — AI infrastructure, systems, backend, macOS.
+Reach me: jorge.amengol@gmail.com · [LinkedIn](https://linkedin.com/in/amengol)
