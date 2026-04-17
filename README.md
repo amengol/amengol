@@ -13,5 +13,5 @@ Also developing [CrewBox](https://crewbox.io) — containerized AI employees wit
 **Current stack:** Python, FastAPI, TypeScript, React, Supabase, Docker, LLMs, MCP.
 **Deep in:** C++, computer graphics, distributed systems, real-time pipelines.
 
-**Open to senior contract engineering work** — AI infrastructure, systems, backend, macOS. 
+**Open to senior contract engineering work** — AI infrastructure, systems, backend, macOS.  
 Reach me: [LinkedIn](https://linkedin.com/in/amengol)
